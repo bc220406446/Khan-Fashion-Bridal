@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+
+  /* Dark Obsidian & Champagne Gold Couture Theme */
+  --color-obsidian: #09080A;
+  --color-velvet: #121014;
+  --color-noir-card: #18151B;
+  --color-ivory: #F5F1EA;
+  --color-parchment: #151217;
+  --color-champagne: #221D24;
+  --color-noir: #09080A;
+  --color-charcoal: #D6CFC4;
+  --color-burgundy: #5E1122;
+  --color-burgundy-deep: #3A0914;
+  --color-gold: #D4AF6A;
+  --color-gold-muted: #B89352;
+  --color-gold-light: #ECD4A2;
+  --color-muted-taupe: #9E9487;
+  --color-border-hairline: rgba(212, 175, 106, 0.2);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #09080A;
+  color: #F5F1EA;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #09080A;
+  color: #F5F1EA;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: #D4AF6A;
+  color: #09080A;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-fade-up-delay-1 {
+  opacity: 0;
+  animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
+}
+
+.animate-fade-up-delay-2 {
+  opacity: 0;
+  animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
+}
+
+.animate-fade-up-delay-3 {
+  opacity: 0;
+  animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards;
+}
+
+.gold-hairline {
+  border-color: rgba(212, 175, 106, 0.22);
+}
